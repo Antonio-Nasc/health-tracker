@@ -44,7 +44,7 @@ describe("useActivityQueries", () => {
       {
         id: "1",
         title: "Corrida",
-        category: "running",
+        category: "correndo",
         date: "2026-05-10",
         durationMinutes: 40,
         calories: 300,
@@ -68,7 +68,7 @@ describe("useActivityQueries", () => {
     const { result } = renderHook(
       () =>
         useActivities({
-          category: "running",
+          category: "correndo",
           fromDate: null,
           toDate: null,
         }),
@@ -79,6 +79,6 @@ describe("useActivityQueries", () => {
 
     await waitFor(() => expect(result.current.isSuccess).toBe(true));
     expect(result.current.data).toHaveLength(1);
-    expect(result.current.data?.[0]?.category).toBe("running");
+    expect(result.current.data?.[0]?.category).toBe("correndo");
   });
 });

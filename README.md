@@ -1,4 +1,4 @@
-﻿# HealthTracker
+# HealthTracker
 
 A modern fitness activity tracker built with **Next.js + TypeScript**, using a modular architecture inspired by **Feature-Sliced Design (FSD)**.
 
@@ -65,8 +65,8 @@ src/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/<your-username>/HealthTracker.git
-cd HealthTracker
+git clone https://github.com/Antonio-Nasc/health-tracker.git
+cd health-tracker
 ```
 
 ### 2. Install dependencies
